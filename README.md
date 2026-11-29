@@ -15,8 +15,8 @@ y, en el apartado *Assets*, elige:
 
 ### Versiones disponibles
 
-Se conserva la última revisión de cada versión (por ejemplo, la 1.3.1 de la serie 1.3). La versión
-portable existe desde la 1.3.
+Se conserva la última revisión de cada versión (por ejemplo, la 1.3.1 de la serie 1.3) y, además, siempre
+las dos últimas versiones publicadas. La versión portable existe desde la 1.3.
 
 | Versión | Instalador | Portable |
 |---|---|---|
