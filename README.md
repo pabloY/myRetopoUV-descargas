@@ -20,7 +20,8 @@ las dos últimas versiones publicadas. La versión portable existe desde la 1.3.
 
 | Versión | Instalador | Portable |
 |---|---|---|
-| **3.10.4** (última) | [Setup-3.10.4-x64.exe](https://github.com/pabloY/myRetopoUV-descargas/releases/download/v3.10.4/myRetopoUV-Setup-3.10.4-x64.exe) | [3.10.4-portable-x64.zip](https://github.com/pabloY/myRetopoUV-descargas/releases/download/v3.10.4/myRetopoUV-3.10.4-portable-x64.zip) |
+| **3.11.0** (última) | [Setup-3.11.0-x64.exe](https://github.com/pabloY/myRetopoUV-descargas/releases/download/v3.11.0/myRetopoUV-Setup-3.11.0-x64.exe) | [3.11.0-portable-x64.zip](https://github.com/pabloY/myRetopoUV-descargas/releases/download/v3.11.0/myRetopoUV-3.11.0-portable-x64.zip) |
+| 3.10.4 | [Setup-3.10.4-x64.exe](https://github.com/pabloY/myRetopoUV-descargas/releases/download/v3.10.4/myRetopoUV-Setup-3.10.4-x64.exe) | [3.10.4-portable-x64.zip](https://github.com/pabloY/myRetopoUV-descargas/releases/download/v3.10.4/myRetopoUV-3.10.4-portable-x64.zip) |
 | 3.10.3 | [Setup-3.10.3-x64.exe](https://github.com/pabloY/myRetopoUV-descargas/releases/download/v3.10.3/myRetopoUV-Setup-3.10.3-x64.exe) | [3.10.3-portable-x64.zip](https://github.com/pabloY/myRetopoUV-descargas/releases/download/v3.10.3/myRetopoUV-3.10.3-portable-x64.zip) |
 | 3.9.0 | [Setup-3.9.0-x64.exe](https://github.com/pabloY/myRetopoUV-descargas/releases/download/v3.9.0/myRetopoUV-Setup-3.9.0-x64.exe) | [3.9.0-portable-x64.zip](https://github.com/pabloY/myRetopoUV-descargas/releases/download/v3.9.0/myRetopoUV-3.9.0-portable-x64.zip) |
 | 3.8.0 | [Setup-3.8.0-x64.exe](https://github.com/pabloY/myRetopoUV-descargas/releases/download/v3.8.0/myRetopoUV-Setup-3.8.0-x64.exe) | [3.8.0-portable-x64.zip](https://github.com/pabloY/myRetopoUV-descargas/releases/download/v3.8.0/myRetopoUV-3.8.0-portable-x64.zip) |
